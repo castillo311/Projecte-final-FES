@@ -1,0 +1,3 @@
+nom,tipus,baixada_mbps,pujada_mbps,latencia_ms,jitter_ms,perdua_pct
+Fibra 600,fibra,600,600,8,2,0.1
+Satel·lit,satèl·lit,120,20,600,40,1.5
