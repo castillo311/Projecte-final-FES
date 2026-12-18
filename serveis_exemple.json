@@ -1,0 +1,16 @@
+{
+  "VoIP": {
+    "baixada_mbps": { "ideal": 1, "limit": 0.1, "pes": 10 },
+    "pujada_mbps": { "ideal": 1, "limit": 0.1, "pes": 10 },
+    "latencia_ms": { "ideal": 50, "limit": 150, "pes": 35 },
+    "jitter_ms": { "ideal": 10, "limit": 30, "pes": 25 },
+    "perdua_pct": { "ideal": 0.5, "limit": 1.0, "pes": 20 }
+  },
+  "Streaming HD/4K": {
+    "baixada_mbps": { "ideal": 25, "limit": 5, "pes": 60 },
+    "pujada_mbps": { "ideal": 2, "limit": 0.5, "pes": 5 },
+    "latencia_ms": { "ideal": 100, "limit": 300, "pes": 10 },
+    "jitter_ms": { "ideal": 30, "limit": 80, "pes": 10 },
+    "perdua_pct": { "ideal": 0.5, "limit": 2.0, "pes": 15 }
+  }
+}
