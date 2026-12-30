@@ -28,14 +28,14 @@ class Llindar:
             if self.ideal == self.limit:
                 return 100.0
             return ((valor - self.limit) / (self.ideal - self.limit)) * 100.0
-        else:
-            if valor <= self.ideal:
-                return 100.0
-            if valor > self.limit:
-                return 0.0
-            if self.ideal == self.limit:
-                return 100.0
-            return ((self.limit - valor) / (self.limit - self.ideal)) * 100.0
+
+        if valor <= self.ideal:
+            return 100.0
+        if valor > self.limit:
+            return 0.0
+        if self.ideal == self.limit:
+            return 100.0
+        return ((self.limit - valor) / (self.limit - self.ideal)) * 100.0
 
     def fora_de_limit(self, valor: float) -> bool:
         if self.mes_es_millor:
