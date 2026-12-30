@@ -9,7 +9,6 @@
 Aplicació de terminal en Python que avalua connexions de xarxa (fibra, 4G, 5G, satèl·lit...) davant dels requisits de diferents serveis (VoIP, videoconferència, streaming HD/4K, jocs en línia i navegació web), calcula una puntuació de 0 a 100, classifica cada combinació com a **Bé**, **Amb limitacions** o **Malament**, recomana la millor connexió per servei i permet exportar els resultats a JSON.
 
 ## Requisits
-* Python 3.10 o superior.
 * No requereix llibreries externes (només la llibreria estàndard de Python).
 
 ## Estructura del projecte
