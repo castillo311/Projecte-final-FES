@@ -7,8 +7,17 @@ class Comparador:
         self.serveis: dict[str, Servei] = {}
         self.resultats: dict[tuple[str, str], Resultat] = {}
 
-    def afegir_connexio(self, connexio: Connexio) -> None:
+    def afegir_connexio(self, connexio: Connexio) -> bool:
+        """Afegeix una connexió nova o actualitza l'existent si té el mateix nom.
+
+        Retorna True si s'ha afegit com a nova, False si s'ha actualitzat.
+        """
+        for i, existent in enumerate(self.connexions):
+            if existent.nom.lower() == connexio.nom.lower():
+                self.connexions[i] = connexio
+                return False
         self.connexions.append(connexio)
+        return True
 
     def establir_serveis(self, serveis: dict[str, Servei]) -> None:
         self.serveis = serveis
