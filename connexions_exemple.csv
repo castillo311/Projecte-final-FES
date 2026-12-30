@@ -1,3 +1,7 @@
 nom,tipus,baixada_mbps,pujada_mbps,latencia_ms,jitter_ms,perdua_pct
 Fibra 600,fibra,600,600,8,2,0.1
-Satel·lit,satèl·lit,120,20,600,40,1.5
+Fibra 100,fibra,100,50,15,4,0.2
+5G Casa,5G,220,35,32,9,0.5
+4G Oficina,4G,45,15,65,18,0.8
+Satèl·lit,satèl·lit,120,20,600,40,1.5
+Fila errònia,fibra,-10,50,10,2,0.0
